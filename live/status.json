@@ -1,46 +1,46 @@
 {
- "run_utc": "2026-12-12T18:03:10+00:00",
+ "run_utc": "2026-12-12T19:03:08+00:00",
  "start_utc": "2026-11-07T08:00:00+00:00",
- "BTCUSDT_1h_last_bar": "2026-12-12T17:00:00+00:00",
+ "BTCUSDT_1h_last_bar": "2026-12-12T18:00:00+00:00",
  "BTCUSDT_4h_last_bar": "2026-12-12T12:00:00+00:00",
  "BTCUSDT_chosen": {
   "2026-11": "FVG-1h",
   "2026-12": "FVG-1h"
  },
- "ETHUSDT_1h_last_bar": "2026-12-12T17:00:00+00:00",
+ "ETHUSDT_1h_last_bar": "2026-12-12T18:00:00+00:00",
  "ETHUSDT_4h_last_bar": "2026-12-12T12:00:00+00:00",
  "ETHUSDT_chosen": {
   "2026-11": "FVG-1h",
   "2026-12": "FVG-1h"
  },
- "new_signals": 1,
+ "new_signals": 0,
  "tracks": {
   "1_registered_multi_2pct": {
-   "trades": 93,
+   "trades": 94,
    "wins": 26,
-   "mean_net": 0.0012299439382716705,
-   "equity": 10191.94,
+   "mean_net": 0.0011739190239153834,
+   "equity": 10068.53,
    "max_dd": -0.3009598702289641
   },
   "2_walkforward_only": {
-   "trades": 93,
+   "trades": 94,
    "wins": 26,
-   "mean_net": 0.0012299439382716705,
-   "equity": 10870.11,
+   "mean_net": 0.0011739190239153834,
+   "equity": 10826.24,
    "max_dd": -0.2297492744800732
   },
   "3_laya_en": {
-   "trades": 93,
+   "trades": 94,
    "wins": 26,
-   "mean_net": 0.0012299439382716705,
-   "equity": 10870.11,
+   "mean_net": 0.0011739190239153834,
+   "equity": 10826.24,
    "max_dd": -0.2297492744800732
   },
   "4_risk_0.5pct_exploratory": {
-   "trades": 93,
+   "trades": 94,
    "wins": 26,
-   "mean_net": 0.0012299439382716705,
-   "equity": 9943.08,
+   "mean_net": 0.0011739190239153834,
+   "equity": 9880.11,
    "max_dd": -0.10690366176999333
   }
  }
